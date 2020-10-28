@@ -7,10 +7,11 @@ Utilizarei o 3T robot para manipular
  *CESUSC - ADS41 -2020/2 - 4ª Fase*
 
 1. **Organização principal:**  
-- aluno.py  
-Representa a classe Aluno  
-- conexao.py  
+- person.py  
+Representa a classe MyPerson
+- connection.py  
 Representa a conexão com o banco de dados mongodb e criação da collection  
 - main.py  
-Representa o arquivo principal que faz tudo acontecer no programa, ele que deve ser executado.
+Representa o arquivo principal que faz tudo acontecer no programa, **ele que deve ser executado**.  
+
 
